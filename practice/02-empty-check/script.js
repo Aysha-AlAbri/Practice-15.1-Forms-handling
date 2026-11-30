@@ -10,3 +10,18 @@
 // "  Omar  " and click: "Hello, Omar".
 
 // your code
+const nameInput = document.getElementById("name");
+const greetButton = document.getElementById("greet");
+const message = document.getElementById("message");
+
+greetButton.addEventListener("click", () => {
+    const cleanName = nameInput.value.trim();
+    if (cleanName === "") {
+        message.textContent = "Please type your name";
+        message.className = "error";
+    } else {
+        message.textContent = "Hello, " + cleanName;
+        message.className = "success";
+
+    }
+});
