@@ -10,3 +10,12 @@
 // The page does not reload.
 
 // your code
+const form = document.getElementById('form');
+const nameInput = document.getElementById('name');
+const message = document.getElementById('message');
+
+form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const name = nameInput.value.trim();
+    message.textContent = `Thank you, ${name}`;
+});
